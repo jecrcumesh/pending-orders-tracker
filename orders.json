@@ -8525,7 +8525,7 @@
   "Stock Yard Available": "Yes",
   "To Be Ordered Qty": "",
   "Available Qty": "",
-  "Order Status": "Ready",
+  "Order Status": "Completed",
   "Machine Processing Required": "",
   "Days Since Order": 4,
   "Expected Delivery Date": "",
@@ -8943,7 +8943,7 @@
   "Machine Processing Required": "Yes",
   "Days Since Order": 3,
   "Expected Delivery Date": "",
-  "Remarks / Notes": "Fluted - 94x69  One Slabs",
+  "Remarks / Notes": "Fluted - 94x69  One Slabs, Sent to CNC.",
   "Contact Number": ""
  },
  {
@@ -9058,7 +9058,7 @@
   "Machine Processing Required": "No",
   "Days Since Order": 4,
   "Expected Delivery Date": "",
-  "Remarks / Notes": "Material Ready But Not Done This Order",
+  "Remarks / Notes": "Material Ready But Not Done This Order. Waiting for Client Truck to load material",
   "Contact Number": ""
  },
  {
@@ -9150,7 +9150,7 @@
   "Machine Processing Required": "No",
   "Days Since Order": 34,
   "Expected Delivery Date": "",
-  "Remarks / Notes": "Material Ready",
+  "Remarks / Notes": "Material Ready, Anil Talk to Client and the will send . On delivery payment",
   "Contact Number": ""
  },
  {
@@ -9215,7 +9215,7 @@
   "Stock Yard Available": "Yes",
   "To Be Ordered Qty": "",
   "Available Qty": "",
-  "Order Status": "Ready",
+  "Order Status": "Completed",
   "Machine Processing Required": "No",
   "Days Since Order": 0,
   "Expected Delivery Date": "",
